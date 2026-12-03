@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101510">
+  <meta name="description" content="Jogo 21 em uma mesa 3D contra um robô.">
+  <title>Jogo 21 — Mesa</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./script.js"></script>
+</head>
+<body>
+  <main class="game" aria-label="Jogo 21">
+    <div class="scene" id="scene" aria-label="Mesa 3D do jogo"></div>
+
+    <header class="hud">
+      <a class="wordmark" href="#" aria-label="Jogo 21">21<span> · MESA</span></a>
+      <div class="round-info">
+        <span>RODADA <strong id="round-number">01</strong></span>
+        <span class="hud-divider"></span>
+        <span><strong id="cards-remaining">9</strong> CARTAS</span>
+      </div>
+      <p class="game-message" id="game-message" aria-live="polite">Jogador 1 começa.</p>
+    </header>
+
+    <div class="player-status player-status-two" id="player-two-status">
+      <span class="player-label">ROBÔ · JOGADOR 2</span>
+      <span class="player-score">
+        <strong id="player-two-score">0</strong>
+        <span class="hidden-card-score" id="player-two-hidden-score" aria-label="valor oculto">+ ?</span>
+        <small>pontos</small>
+      </span>
+      <span class="turn-indicator">SUA VEZ</span>
+    </div>
+
+    <div class="player-status player-status-one is-active" id="player-one-status">
+      <span class="player-label">JOGADOR 1</span>
+      <span class="player-score"><strong id="player-one-score">0</strong><small>pontos</small></span>
+      <span class="turn-indicator">SUA VEZ</span>
+    </div>
+
+    <footer class="controls" aria-label="Ações da partida">
+      <button class="game-button game-button-primary" id="hit-button" type="button">Comprar carta</button>
+      <button class="game-button" id="stay-button" type="button">Passar</button>
+      <button class="new-round-button" id="new-round-button" type="button" aria-label="Iniciar nova rodada" title="Nova rodada">↻</button>
+    </footer>
+
+    <p class="scene-error" id="scene-error" role="status" hidden></p>
+  </main>
+</body>
+</html>

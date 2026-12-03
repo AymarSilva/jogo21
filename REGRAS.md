@@ -18,11 +18,12 @@
 
 1. Os jogadores alternam seus turnos.
 2. Em cada turno, o jogador pode:
-   - **Hit:** comprar uma carta.
-   - **Stay:** manter sua pontuação e encerrar suas compras.
+   - **Hit:** comprar uma carta; após a compra, a vez passa imediatamente para o outro jogador e qualquer sequência de Stay é interrompida.
+   - **Stay:** passar a vez; dois Stay consecutivos encerram a rodada.
 3. Cada jogador possui uma carta inicialmente oculta.
 4. As demais cartas permanecem visíveis aos dois jogadores.
-5. Quando ambos escolhem Stay consecutivamente, a rodada termina e as cartas ocultas são reveladas, desde que não existam efeitos pendentes.
+5. Estourar 21 impede o jogador de comprar mais cartas, mas não encerra a rodada; ele ainda pode escolher Stay.
+6. A rodada também termina quando o baralho compartilhado fica vazio, e as cartas ocultas são reveladas.
 
 ## **4. Determinação do vencedor**
 

@@ -1,0 +1,55 @@
+.controls {
+  position: absolute;
+  z-index: 2;
+  bottom: 0;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  min-height: 76px;
+  padding: 12px 20px max(16px, env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line);
+  background: linear-gradient(0deg, rgba(10, 14, 11, .9), rgba(10, 14, 11, .5));
+  backdrop-filter: blur(12px);
+  transform: translateX(-50%);
+}
+
+.game-button,
+.new-round-button {
+  min-height: 42px;
+  padding: 0 20px;
+  border: 1px solid rgba(220, 213, 183, .28);
+  border-radius: 3px;
+  background: rgba(30, 36, 29, .83);
+  color: var(--ink);
+  cursor: pointer;
+  transition: background 160ms ease, border-color 160ms ease, opacity 160ms ease;
+}
+
+.game-button { min-width: 128px; font-size: 12px; font-weight: 600; }
+.game-button-primary { border-color: #bda05e; background: #bda05e; color: #1b1b13; }
+.game-button:hover:not(:disabled),
+.new-round-button:hover { border-color: var(--gold); background: #323b2f; }
+.game-button-primary:hover:not(:disabled) { background: #d5bb78; }
+.game-button:disabled { cursor: not-allowed; opacity: .42; }
+.new-round-button { width: 42px; padding: 0; color: var(--gold); font-size: 21px; }
+
+.scene-error {
+  position: absolute;
+  z-index: 3;
+  top: 50%;
+  left: 50%;
+  max-width: min(460px, calc(100% - 40px));
+  margin: 0;
+  padding: 16px 20px;
+  border: 1px solid rgba(229, 156, 131, .55);
+  border-radius: 4px;
+  background: rgba(22, 18, 15, .94);
+  color: #f0c3ad;
+  font-size: 13px;
+  line-height: 1.6;
+  text-align: center;
+  transform: translate(-50%, -50%);
+}
